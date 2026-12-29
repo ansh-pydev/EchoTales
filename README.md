@@ -6,6 +6,10 @@ Placing a 3D-printed tactile tile on the reader plays an audio clip.
 This is a student prototype from the Department of ECE, Dayananda Sagar Academy
 of Technology and Management (DSATM), Bengaluru.
 
+![EchoTales device](images/device-top.jpg)
+
+The device has three reader positions. The published sketch runs one of them.
+
 ## How this code works
 An Arduino UNO reads a tag's UID with an MFRC522 reader, matches it against a
 list in the sketch, and tells a DFPlayer Mini which track to play.
@@ -36,6 +40,19 @@ Install from the Arduino IDE Library Manager: `MFRC522` and `DFRobotDFPlayerMini
 2. Open `firmware/echotales/echotales.ino` and upload it to the UNO.
 3. Open the Serial Monitor at 9600 baud and tap a tag to see its UID.
 4. Replace the UIDs in the sketch with your own.
+
+## Photos
+| Front | Inside | Tile designs |
+|---|---|---|
+| ![Front](images/device-front.jpg) | ![Inside](images/inside.jpg) | ![Tiles](images/tile-designs.jpg) |
+
+## Three-reader design diagram
+This diagram shows the full three-reader design. Its pin assignments differ from
+the published sketch, so wire from the table above when using this code.
+
+![Circuit diagram](images/circuit-diagram-3-readers.jpg)
+
+Paper: [EchoTales_Paper.pdf](EchoTales_Paper.pdf)
 
 ## Limitations
 Technical prototype. It has not been formally evaluated for usability,
